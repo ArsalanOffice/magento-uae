@@ -1,0 +1,5 @@
+sku,name,attribute_set_code,product_type,price,visibility,status,color,size,configurable_variations,configurable_variation_labels,associated_skus,base_image,small_image,thumbnail_image,additional_images
+TSHIRT-BLUE-S,Blue T-Shirt Small,Default,simple,10,Not Visible Individually,1,black,Small,,,,/image14.jpg,/image14.jpg,/image14.jpg,"/image05.jpg,/image10.jpg"
+TSHIRT-BLUE-M,Blue T-Shirt Medium,Default,simple,10,Not Visible Individually,1,black,Medium,,,,/image15.jpg,/image15.jpg,/image15.jpg,"/image06.jpg,/image11.jpg"
+TSHIRT-BLUE-L,Blue T-Shirt Large,Default,simple,10,Not Visible Individually,1,black,Large,,,,/image16.jpg,/image16.jpg,/image16.jpg,"/image07.jpg,/image12.jpg"
+TSHIRT-BLUE,Blue T-Shirt,Default,configurable,10,"Catalog, Search",1,,,"sku=TSHIRT-BLUE-S,color=Blue,size=Small|sku=TSHIRT-BLUE-M,color=Blue,size=Medium|sku=TSHIRT-BLUE-L,color=Blue,size=Large,","color=Color,size=Size","TSHIRT-BLUE-S,TSHIRT-BLUE-M,TSHIRT-BLUE-L",,,,

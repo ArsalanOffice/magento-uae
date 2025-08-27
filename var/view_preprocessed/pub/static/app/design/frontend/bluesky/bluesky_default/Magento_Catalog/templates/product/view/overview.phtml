@@ -1,0 +1,1 @@
+<?php /** @var \Magento\Catalog\Block\Product\View $block */ $_product = $block->getProduct(); $overview = $_product->getData('overview'); if ($overview): ?> <div class="product-overview"><p><?= $block->escapeHtml($overview, ['b', 'strong', 'i', 'em', 'br', 'ul', 'ol', 'li']) ?></p></div><?php endif; ?>

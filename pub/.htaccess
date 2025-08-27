@@ -1,0 +1,158 @@
+############################################
+## Optional override of deployment mode
+# SetEnv MAGE_MODE developer
+
+############################################
+## GoDaddy/CGI/Shared hosting compatibility
+
+# Action php5-cgi /cgi-bin/php5-cgi
+# AddHandler php5-cgi .php
+# AddType x-mapp-php5 .php
+# AddHandler x-mapp-php5 .php
+
+############################################
+## PHP settings
+
+<IfModule mod_php7.c>
+    php_value memory_limit 756M
+    php_value max_execution_time 18000
+    php_flag session.auto_start off
+</IfModule>
+
+<IfModule mod_php.c>
+    php_value memory_limit 756M
+    php_value max_execution_time 18000
+    php_flag session.auto_start off
+</IfModule>
+
+############################################
+## Security and compression settings
+
+<IfModule mod_security.c>
+    SecFilterEngine Off
+    SecFilterScanPOST Off
+</IfModule>
+
+<IfModule mod_deflate.c>
+    # Enable compression for specified MIME types
+    AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css text/javascript application/javascript application/x-javascript application/json image/svg+xml
+</IfModule>
+
+<IfModule mod_ssl.c>
+    SSLOptions StdEnvVars
+</IfModule>
+
+############################################
+## Apache Rewrite Settings
+
+<IfModule mod_rewrite.c>
+    Options +FollowSymLinks
+    RewriteEngine on
+
+    # Rewrite Base if Magento is in subfolder
+    # RewriteBase /magento/
+
+    RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+    RewriteCond %{REQUEST_METHOD} ^TRAC[EK]
+    RewriteRule .* - [L,R=405]
+
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_FILENAME} !-l
+    RewriteRule .* index.php [L]
+</IfModule>
+
+############################################
+## Character Encoding
+
+AddDefaultCharset Off
+AddType 'text/html; charset=UTF-8' html
+
+############################################
+## MIME Type Fix (IMPORTANT)
+
+AddType text/css .css
+
+############################################
+## Expiry Headers
+
+<IfModule mod_expires.c>
+    ExpiresDefault "access plus 1 year"
+    ExpiresByType text/html A0
+    ExpiresByType text/plain A0
+    ExpiresByType text/css "access plus 1 month"
+    ExpiresByType application/javascript "access plus 1 month"
+    ExpiresByType image/* "access plus 1 year"
+</IfModule>
+
+############################################
+## Deny access to sensitive files
+
+<FilesMatch "(^\.|~$|\.bak$|\.swp$|\.sql$|\.tgz$|\.log$)">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+<Files RELEASE_NOTES.txt>
+    <IfVersion < 2.4>
+        Order allow,deny
+        Deny from all
+    </IfVersion>
+    <IfVersion >= 2.4>
+        Require all denied
+    </IfVersion>
+</Files>
+
+<Files .htaccess>
+    <IfVersion < 2.4>
+        Order allow,deny
+        Deny from all
+    </IfVersion>
+    <IfVersion >= 2.4>
+        Require all denied
+    </IfVersion>
+</Files>
+
+<Files cron.php>
+    <IfVersion < 2.4>
+        Order allow,deny
+        Deny from all
+    </IfVersion>
+    <IfVersion >= 2.4>
+        Require all denied
+    </IfVersion>
+</Files>
+
+<Files .user.ini>
+    <IfVersion < 2.4>
+        Order allow,deny
+        Deny from all
+    </IfVersion>
+    <IfVersion >= 2.4>
+        Require all denied
+    </IfVersion>
+</Files>
+
+############################################
+## Custom Error Documents
+
+ErrorDocument 404 /errors/404.php
+ErrorDocument 403 /errors/404.php
+
+############################################
+## Internet Explorer Compatibility
+
+<IfModule mod_headers.c>
+    Header set X-UA-Compatible "IE=edge"
+
+    <FilesMatch "\.(css|js|jpg|jpeg|png|gif|svg|woff|woff2|ttf|eot|ico)$">
+        Header unset X-UA-Compatible
+    </FilesMatch>
+
+    Header set X-Frame-Options SAMEORIGIN
+</IfModule>
+
+############################################
+## Default index file
+
+DirectoryIndex index.php

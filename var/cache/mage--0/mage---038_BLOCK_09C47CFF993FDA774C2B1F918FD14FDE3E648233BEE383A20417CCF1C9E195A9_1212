@@ -1,0 +1,32 @@
+a:4:{s:4:"hash";s:0:"";s:5:"mtime";i:1755262297;s:6:"expire";i:1755265897;s:4:"tags";s:48:"038_BLOCK_HTML,038_CAT_P_1212,038_CAT_P,038_MAGE";}
+                <div class="swatch-opt-1212"
+         data-role="swatch-option-1212"></div>
+
+    <script type="text/x-magento-init">
+        {
+            "[data-role=swatch-option-1212]": {
+                "Magento_Swatches/js/swatch-renderer": {
+                    "selectorProduct": ".product-item-details",
+                    "onlySwatches": true,
+                    "enableControlLabel": false,
+                    "numberToShow": 16,
+                    "jsonConfig": {"attributes":{"159":{"id":"159","code":"size","label":"Size","options":[{"id":"21","label":"Extra Small","products":["1207"]},{"id":"22","label":"Small","products":["1208"]},{"id":"23","label":"Medium","products":["1209"]},{"id":"24","label":"Large","products":["1210"]},{"id":"26","label":"Double XL","products":["1211"]}],"position":"0"}},"template":"AED\u00a0<%- data.price %>","currencyFormat":"AED\u00a0%s","optionPrices":{"1207":{"baseOldPrice":{"amount":150},"oldPrice":{"amount":150},"basePrice":{"amount":150},"finalPrice":{"amount":150},"tierPrices":[],"msrpPrice":{"amount":0}},"1208":{"baseOldPrice":{"amount":150},"oldPrice":{"amount":150},"basePrice":{"amount":150},"finalPrice":{"amount":150},"tierPrices":[],"msrpPrice":{"amount":0}},"1209":{"baseOldPrice":{"amount":150},"oldPrice":{"amount":150},"basePrice":{"amount":150},"finalPrice":{"amount":150},"tierPrices":[],"msrpPrice":{"amount":0}},"1210":{"baseOldPrice":{"amount":150},"oldPrice":{"amount":150},"basePrice":{"amount":150},"finalPrice":{"amount":150},"tierPrices":[],"msrpPrice":{"amount":0}},"1211":{"baseOldPrice":{"amount":150},"oldPrice":{"amount":150},"basePrice":{"amount":150},"finalPrice":{"amount":150},"tierPrices":[],"msrpPrice":{"amount":0}}},"priceFormat":{"pattern":"AED\u00a0%s","precision":2,"requiredPrecision":2,"decimalSymbol":".","groupSymbol":",","groupLength":3,"integerRequired":false},"prices":{"baseOldPrice":{"amount":150},"oldPrice":{"amount":150},"basePrice":{"amount":150},"finalPrice":{"amount":150}},"productId":"1212","chooseText":"Choose an Option...","images":[],"index":{"1207":{"159":"21"},"1208":{"159":"22"},"1209":{"159":"23"},"1210":{"159":"24"},"1211":{"159":"26"}},"salable":[],"canDisplayShowOutOfStockStatus":false,"preSelectedGallery":[],"channel":"website","salesChannelCode":"base","sku":{"1207":"01121696-EXS-GRY","1208":"01121696-00S-GRY","1209":"01121696-00M-GRY","1210":"01121696-00L-GRY","1211":"01121696-XXL-GRY"}},
+                    "jsonSwatchConfig": [],
+                    "mediaCallback": "http\u003A\u002F\u002Fmagento\u002Duae.uigmts.com\u002Fswatches\u002Fajax\u002Fmedia\u002F",
+                    "jsonSwatchImageSizeConfig": {"swatchImage":{"width":40,"height":40},"swatchThumb":{"height":90,"width":110}},
+                    "showTooltip": 1                }
+            }
+        }
+    </script>
+
+    <script type="text/x-magento-init">
+        {
+            "[data-role=priceBox][data-price-box=product-id-1212]": {
+                "priceBox": {
+                    "priceConfig": {
+                        "priceFormat": {"pattern":"AED\u00a0%s","precision":2,"requiredPrecision":2,"decimalSymbol":".","groupSymbol":",","groupLength":3,"integerRequired":false},
+                        "prices": {"baseOldPrice":{"amount":150},"oldPrice":{"amount":150},"basePrice":{"amount":150},"finalPrice":{"amount":150}}                    }
+                }
+            }
+        }
+    </script>

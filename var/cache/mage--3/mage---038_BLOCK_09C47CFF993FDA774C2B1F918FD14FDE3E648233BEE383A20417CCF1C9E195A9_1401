@@ -1,0 +1,32 @@
+a:4:{s:4:"hash";s:0:"";s:5:"mtime";i:1756220367;s:6:"expire";i:1756223967;s:4:"tags";s:48:"038_BLOCK_HTML,038_CAT_P_1401,038_CAT_P,038_MAGE";}
+                <div class="swatch-opt-1401"
+         data-role="swatch-option-1401"></div>
+
+    <script type="text/x-magento-init">
+        {
+            "[data-role=swatch-option-1401]": {
+                "Magento_Swatches/js/swatch-renderer": {
+                    "selectorProduct": ".product-item-details",
+                    "onlySwatches": true,
+                    "enableControlLabel": false,
+                    "numberToShow": 16,
+                    "jsonConfig": {"attributes":{"159":{"id":"159","code":"size","label":"Size","options":[{"id":"39","label":"2 Years to 2 Years","products":["1394"]},{"id":"40","label":"3 Years to 4 Years","products":["1395"]},{"id":"41","label":"4 Years to 5 Years","products":["1396"]},{"id":"42","label":"5 Years to 6 Years","products":["1397"]},{"id":"43","label":"6 Years to 7 Years","products":["1398"]}],"position":"0"}},"template":"AED\u00a0<%- data.price %>","currencyFormat":"AED\u00a0%s","optionPrices":{"1394":{"baseOldPrice":{"amount":1000},"oldPrice":{"amount":1000},"basePrice":{"amount":1000},"finalPrice":{"amount":1000},"tierPrices":[],"msrpPrice":{"amount":0}},"1395":{"baseOldPrice":{"amount":1000},"oldPrice":{"amount":1000},"basePrice":{"amount":1000},"finalPrice":{"amount":1000},"tierPrices":[],"msrpPrice":{"amount":0}},"1396":{"baseOldPrice":{"amount":1000},"oldPrice":{"amount":1000},"basePrice":{"amount":1000},"finalPrice":{"amount":1000},"tierPrices":[],"msrpPrice":{"amount":0}},"1397":{"baseOldPrice":{"amount":1000},"oldPrice":{"amount":1000},"basePrice":{"amount":1000},"finalPrice":{"amount":1000},"tierPrices":[],"msrpPrice":{"amount":0}},"1398":{"baseOldPrice":{"amount":1000},"oldPrice":{"amount":1000},"basePrice":{"amount":1000},"finalPrice":{"amount":1000},"tierPrices":[],"msrpPrice":{"amount":0}}},"priceFormat":{"pattern":"AED\u00a0%s","precision":2,"requiredPrecision":2,"decimalSymbol":".","groupSymbol":",","groupLength":3,"integerRequired":false},"prices":{"baseOldPrice":{"amount":1000},"oldPrice":{"amount":1000},"basePrice":{"amount":1000},"finalPrice":{"amount":1000}},"productId":"1401","chooseText":"Choose an Option...","images":[],"index":{"1394":{"159":"39"},"1395":{"159":"40"},"1396":{"159":"41"},"1397":{"159":"42"},"1398":{"159":"43"}},"salable":[],"canDisplayShowOutOfStockStatus":false,"channel":"website","salesChannelCode":"base","sku":{"1394":"01154089-2Y3-MUL","1395":"01154089-3Y4-MUL","1396":"01154089-4Y5-MUL","1397":"01154089-5Y6-MUL","1398":"01154089-6Y7-MUL"}},
+                    "jsonSwatchConfig": [],
+                    "mediaCallback": "http\u003A\u002F\u002Fmagento\u002Duae.uigmts.com\u002Fswatches\u002Fajax\u002Fmedia\u002F",
+                    "jsonSwatchImageSizeConfig": {"swatchImage":{"width":40,"height":40},"swatchThumb":{"height":90,"width":110}},
+                    "showTooltip": 1                }
+            }
+        }
+    </script>
+
+    <script type="text/x-magento-init">
+        {
+            "[data-role=priceBox][data-price-box=product-id-1401]": {
+                "priceBox": {
+                    "priceConfig": {
+                        "priceFormat": {"pattern":"AED\u00a0%s","precision":2,"requiredPrecision":2,"decimalSymbol":".","groupSymbol":",","groupLength":3,"integerRequired":false},
+                        "prices": {"baseOldPrice":{"amount":1000},"oldPrice":{"amount":1000},"basePrice":{"amount":1000},"finalPrice":{"amount":1000}}                    }
+                }
+            }
+        }
+    </script>

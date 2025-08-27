@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<root>
+  <themes>
+    <id><![CDATA[36891241]]></id>
+    <name><![CDATA[Minimog - Clean minimal Magento 2 theme]]></name>
+    <des><![CDATA[You need install theme before use importer. Importing demo data is the easiest way to setup your theme. It will allow you to quickly edit everything. You can select import theme for each store view. Reload storefront after imported.]]></des>
+    <home>
+      <title><![CDATA[Default Store View]]></title>
+      <identifier><![CDATA[default]]></identifier>
+      <image><![CDATA[blueskytechmage.com/preview/kalles/default.jpg]]></image>
+      <linkpreview><![CDATA[blueskytechmage.com/kalles/default]]></linkpreview>
+    </home>
+  </themes>
+</root>

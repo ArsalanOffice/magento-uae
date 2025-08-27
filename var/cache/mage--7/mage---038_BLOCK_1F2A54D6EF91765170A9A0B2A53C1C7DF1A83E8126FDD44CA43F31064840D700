@@ -1,0 +1,213 @@
+a:4:{s:4:"hash";s:0:"";s:5:"mtime";i:1756220367;s:6:"expire";i:1756306767;s:4:"tags";s:77:"038_CAT_P,038_BLOCK_HTML,038_CAT_P_1454,038_CAT_P_1446,038_CAT_C_152,038_MAGE";}
+<div class="section widget-product-advanced widget-product-advanced-slider-carousel margin_item--10">
+				<div class="elementor__content product-items widget-product-advanced-slider products-grid first-loading-slick">
+	    	    <div class="product-item">
+	        <div class="product-item-info">
+				<div class="product_item_images">
+					<a href="http://magento-uae.uigmts.com/271550-crm.html" class="product-item-photo">
+						 
+<span class="product-image-container product-image-container-1454" style="width: 1000px;" data-hover="image_hover_effects--zoom">
+    <span class="product-image-wrapper" style="padding-bottom: 125%;">
+                    <img class="product-image-photo lazyload"
+                                data-src="http://magento-uae.uigmts.com/media/catalog/product/cache/d2f67c73b577dcc7e92d352c78f895b2/1/_/1_77.jpg"
+                src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII="
+                loading="lazy"
+                width="1000"
+                height="1250"
+                alt="JJPW-JPW-DB-04-014"/>
+                        <img class="products-image-hover lazyload" data-src="http://magento-uae.uigmts.com/media/catalog/product/cache/720f14777f4354305cca7d2852c28bb9/2/_/2_82.jpg"
+                src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII="
+                loading="lazy"
+                width="1000"
+                height="1250"
+                alt="JJPW-JPW-DB-04-014"/>
+                        </span>
+    <span class="product-label">
+                    </span>
+</span>					</a>
+						                    <div class="product-item-inner">
+	                        <div class="product-item-actions">
+								<div class="product-item-actions_middle">
+																			<div class="actions-primary">
+																																			<form data-role="tocart-form" data-product-sku="271550-CRM" action="http://magento-uae.uigmts.com/checkout/cart/add/uenc/aHR0cDovL21hZ2VudG8tdWFlLnVpZ210cy5jb20v/product/1454/" method="post">
+													<input type="hidden" name="product" value="1454">
+													<input type="hidden" name="uenc" value="aHR0cDovL21hZ2VudG8tdWFlLnVpZ210cy5jb20vY2hlY2tvdXQvY2FydC9hZGQvdWVuYy9hSFIwY0RvdkwyMWhaMlZ1ZEc4dGRXRmxMblZwWjIxMGN5NWpiMjB2L3Byb2R1Y3QvMTQ1NC8~">
+													<input name="form_key" type="hidden" value="OXfCUOiKfA226N9D" />													<button type="submit"
+															title="Add to Cart"
+															class="action tocart primary">
+														<span>Add to Cart</span>
+													</button>
+												</form>
+																					</div>
+																	</div>
+	                            	                                <div class="actions-secondary" data-role="add-to-links">
+	                                    	                                    	                                        	                                        <a href="#" class="action tocompare" data-post='{"action":"http:\/\/magento-uae.uigmts.com\/catalog\/product_compare\/add\/","data":{"product":"1454","uenc":"aHR0cDovL21hZ2VudG8tdWFlLnVpZ210cy5jb20v"}}' title="Add&#x20;to&#x20;Compare">
+	                                            <span>Add to Compare</span>
+	                                        </a>
+	                                    	                                </div>
+	                            	                        </div>
+	                    </div>
+	                				</div>
+	            <div class="product-item-details">
+                    	                <strong class="product-item-name">
+	                    <a title="JJPW-JPW-DB-04-014"
+	                       href="http://magento-uae.uigmts.com/271550-crm.html"
+	                       class="product-item-link">
+	                        JJPW-JPW-DB-04-014	                    </a>
+	                </strong>
+                    													      
+	                <div class="price-box price-final_price" data-role="priceBox" data-product-id="1454" data-price-box="product-id-1454"><span class="normal-price">
+    
+
+<span class="price-container price-final_price&#x20;tax&#x20;weee"
+        >
+            <span class="price-label">As low as</span>
+        <span                 data-price-amount="200"
+        data-price-type="finalPrice"
+        class="price-wrapper "
+    ><span class="price">AED 200.00</span></span>
+        </span>
+</span>
+
+
+</div>
+	                                <div class="swatch-opt-1454"
+         data-role="swatch-option-1454"></div>
+
+    <script type="text/x-magento-init">
+        {
+            "[data-role=swatch-option-1454]": {
+                "Magento_Swatches/js/swatch-renderer": {
+                    "selectorProduct": ".product-item-details",
+                    "onlySwatches": true,
+                    "enableControlLabel": false,
+                    "numberToShow": 16,
+                    "jsonConfig": {"attributes":{"159":{"id":"159","code":"size","label":"Size","options":[{"id":"21","label":"Extra Small","products":["1449"]},{"id":"22","label":"Small","products":["1450"]},{"id":"23","label":"Medium","products":["1451"]},{"id":"24","label":"Large","products":["1452"]},{"id":"25","label":"Extra Large","products":["1453"]}],"position":"0"}},"template":"AED\u00a0<%- data.price %>","currencyFormat":"AED\u00a0%s","optionPrices":{"1449":{"baseOldPrice":{"amount":200},"oldPrice":{"amount":200},"basePrice":{"amount":200},"finalPrice":{"amount":200},"tierPrices":[],"msrpPrice":{"amount":0}},"1450":{"baseOldPrice":{"amount":200},"oldPrice":{"amount":200},"basePrice":{"amount":200},"finalPrice":{"amount":200},"tierPrices":[],"msrpPrice":{"amount":0}},"1451":{"baseOldPrice":{"amount":200},"oldPrice":{"amount":200},"basePrice":{"amount":200},"finalPrice":{"amount":200},"tierPrices":[],"msrpPrice":{"amount":0}},"1452":{"baseOldPrice":{"amount":200},"oldPrice":{"amount":200},"basePrice":{"amount":200},"finalPrice":{"amount":200},"tierPrices":[],"msrpPrice":{"amount":0}},"1453":{"baseOldPrice":{"amount":200},"oldPrice":{"amount":200},"basePrice":{"amount":200},"finalPrice":{"amount":200},"tierPrices":[],"msrpPrice":{"amount":0}}},"priceFormat":{"pattern":"AED\u00a0%s","precision":2,"requiredPrecision":2,"decimalSymbol":".","groupSymbol":",","groupLength":3,"integerRequired":false},"prices":{"baseOldPrice":{"amount":200},"oldPrice":{"amount":200},"basePrice":{"amount":200},"finalPrice":{"amount":200}},"productId":"1454","chooseText":"Choose an Option...","images":[],"index":{"1449":{"159":"21"},"1450":{"159":"22"},"1451":{"159":"23"},"1452":{"159":"24"},"1453":{"159":"25"}},"salable":[],"canDisplayShowOutOfStockStatus":false,"channel":"website","salesChannelCode":"base","sku":{"1449":"00271550-EXS-CRM","1450":"00271550-00M-CRM","1451":"00271550-00L-CRM","1452":"00271550-OXL-CRM","1453":"00271550-XXL-CRM"}},
+                    "jsonSwatchConfig": [],
+                    "mediaCallback": "http\u003A\u002F\u002Fmagento\u002Duae.uigmts.com\u002Fswatches\u002Fajax\u002Fmedia\u002F",
+                    "jsonSwatchImageSizeConfig": {"swatchImage":{"width":40,"height":40},"swatchThumb":{"height":90,"width":110}},
+                    "showTooltip": 1                }
+            }
+        }
+    </script>
+
+    <script type="text/x-magento-init">
+        {
+            "[data-role=priceBox][data-price-box=product-id-1454]": {
+                "priceBox": {
+                    "priceConfig": {
+                        "priceFormat": {"pattern":"AED\u00a0%s","precision":2,"requiredPrecision":2,"decimalSymbol":".","groupSymbol":",","groupLength":3,"integerRequired":false},
+                        "prices": {"baseOldPrice":{"amount":200},"oldPrice":{"amount":200},"basePrice":{"amount":200},"finalPrice":{"amount":200}}                    }
+                }
+            }
+        }
+    </script>
+	            </div>
+	        </div>
+	    </div>
+	    	    <div class="product-item">
+	        <div class="product-item-info">
+				<div class="product_item_images">
+					<a href="http://magento-uae.uigmts.com/270195-grn.html" class="product-item-photo">
+						 
+<span class="product-image-container product-image-container-1446" style="width: 1000px;" data-hover="image_hover_effects--zoom">
+    <span class="product-image-wrapper" style="padding-bottom: 125%;">
+                    <img class="product-image-photo lazyload"
+                                data-src="http://magento-uae.uigmts.com/media/catalog/product/cache/d2f67c73b577dcc7e92d352c78f895b2/1/_/1_74.jpg"
+                src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII="
+                loading="lazy"
+                width="1000"
+                height="1250"
+                alt="JJPW-JPS-DB-04-3936"/>
+                        <img class="products-image-hover lazyload" data-src="http://magento-uae.uigmts.com/media/catalog/product/cache/720f14777f4354305cca7d2852c28bb9/2/_/2_79.jpg"
+                src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII="
+                loading="lazy"
+                width="1000"
+                height="1250"
+                alt="JJPW-JPS-DB-04-3936"/>
+                        </span>
+    <span class="product-label">
+                    </span>
+</span>					</a>
+						                    <div class="product-item-inner">
+	                        <div class="product-item-actions">
+								<div class="product-item-actions_middle">
+																			<div class="actions-primary">
+																																			<form data-role="tocart-form" data-product-sku="270195-GRN" action="http://magento-uae.uigmts.com/checkout/cart/add/uenc/aHR0cDovL21hZ2VudG8tdWFlLnVpZ210cy5jb20v/product/1446/" method="post">
+													<input type="hidden" name="product" value="1446">
+													<input type="hidden" name="uenc" value="aHR0cDovL21hZ2VudG8tdWFlLnVpZ210cy5jb20vY2hlY2tvdXQvY2FydC9hZGQvdWVuYy9hSFIwY0RvdkwyMWhaMlZ1ZEc4dGRXRmxMblZwWjIxMGN5NWpiMjB2L3Byb2R1Y3QvMTQ0Ni8~">
+													<input name="form_key" type="hidden" value="OXfCUOiKfA226N9D" />													<button type="submit"
+															title="Add to Cart"
+															class="action tocart primary">
+														<span>Add to Cart</span>
+													</button>
+												</form>
+																					</div>
+																	</div>
+	                            	                                <div class="actions-secondary" data-role="add-to-links">
+	                                    	                                    	                                        	                                        <a href="#" class="action tocompare" data-post='{"action":"http:\/\/magento-uae.uigmts.com\/catalog\/product_compare\/add\/","data":{"product":"1446","uenc":"aHR0cDovL21hZ2VudG8tdWFlLnVpZ210cy5jb20v"}}' title="Add&#x20;to&#x20;Compare">
+	                                            <span>Add to Compare</span>
+	                                        </a>
+	                                    	                                </div>
+	                            	                        </div>
+	                    </div>
+	                				</div>
+	            <div class="product-item-details">
+                    	                <strong class="product-item-name">
+	                    <a title="JJPW-JPS-DB-04-3936"
+	                       href="http://magento-uae.uigmts.com/270195-grn.html"
+	                       class="product-item-link">
+	                        JJPW-JPS-DB-04-3936	                    </a>
+	                </strong>
+                    													      
+	                <div class="price-box price-final_price" data-role="priceBox" data-product-id="1446" data-price-box="product-id-1446"><span class="normal-price">
+    
+
+<span class="price-container price-final_price&#x20;tax&#x20;weee"
+        >
+            <span class="price-label">As low as</span>
+        <span                 data-price-amount="200"
+        data-price-type="finalPrice"
+        class="price-wrapper "
+    ><span class="price">AED 200.00</span></span>
+        </span>
+</span>
+
+
+</div>
+	                                <div class="swatch-opt-1446"
+         data-role="swatch-option-1446"></div>
+
+    <script type="text/x-magento-init">
+        {
+            "[data-role=swatch-option-1446]": {
+                "Magento_Swatches/js/swatch-renderer": {
+                    "selectorProduct": ".product-item-details",
+                    "onlySwatches": true,
+                    "enableControlLabel": false,
+                    "numberToShow": 16,
+                    "jsonConfig": {"attributes":{"159":{"id":"159","code":"size","label":"Size","options":[{"id":"21","label":"Extra Small","products":["1440"]},{"id":"22","label":"Small","products":["1441"]},{"id":"23","label":"Medium","products":["1442"]},{"id":"24","label":"Large","products":["1443"]},{"id":"25","label":"Extra Large","products":["1444"]}],"position":"0"}},"template":"AED\u00a0<%- data.price %>","currencyFormat":"AED\u00a0%s","optionPrices":{"1440":{"baseOldPrice":{"amount":200},"oldPrice":{"amount":200},"basePrice":{"amount":200},"finalPrice":{"amount":200},"tierPrices":[],"msrpPrice":{"amount":0}},"1441":{"baseOldPrice":{"amount":200},"oldPrice":{"amount":200},"basePrice":{"amount":200},"finalPrice":{"amount":200},"tierPrices":[],"msrpPrice":{"amount":0}},"1442":{"baseOldPrice":{"amount":200},"oldPrice":{"amount":200},"basePrice":{"amount":200},"finalPrice":{"amount":200},"tierPrices":[],"msrpPrice":{"amount":0}},"1443":{"baseOldPrice":{"amount":200},"oldPrice":{"amount":200},"basePrice":{"amount":200},"finalPrice":{"amount":200},"tierPrices":[],"msrpPrice":{"amount":0}},"1444":{"baseOldPrice":{"amount":200},"oldPrice":{"amount":200},"basePrice":{"amount":200},"finalPrice":{"amount":200},"tierPrices":[],"msrpPrice":{"amount":0}}},"priceFormat":{"pattern":"AED\u00a0%s","precision":2,"requiredPrecision":2,"decimalSymbol":".","groupSymbol":",","groupLength":3,"integerRequired":false},"prices":{"baseOldPrice":{"amount":200},"oldPrice":{"amount":200},"basePrice":{"amount":200},"finalPrice":{"amount":200}},"productId":"1446","chooseText":"Choose an Option...","images":[],"index":{"1440":{"159":"21"},"1441":{"159":"22"},"1442":{"159":"23"},"1443":{"159":"24"},"1444":{"159":"25"}},"salable":[],"canDisplayShowOutOfStockStatus":false,"channel":"website","salesChannelCode":"base","sku":{"1440":"00270195-EXS-GRN","1441":"00270195-00S-GRN","1442":"00270195-00M-GRN","1443":"00270195-00L-GRN","1444":"00270195-OXL-GRN"}},
+                    "jsonSwatchConfig": [],
+                    "mediaCallback": "http\u003A\u002F\u002Fmagento\u002Duae.uigmts.com\u002Fswatches\u002Fajax\u002Fmedia\u002F",
+                    "jsonSwatchImageSizeConfig": {"swatchImage":{"width":40,"height":40},"swatchThumb":{"height":90,"width":110}},
+                    "showTooltip": 1                }
+            }
+        }
+    </script>
+
+    <script type="text/x-magento-init">
+        {
+            "[data-role=priceBox][data-price-box=product-id-1446]": {
+                "priceBox": {
+                    "priceConfig": {
+                        "priceFormat": {"pattern":"AED\u00a0%s","precision":2,"requiredPrecision":2,"decimalSymbol":".","groupSymbol":",","groupLength":3,"integerRequired":false},
+                        "prices": {"baseOldPrice":{"amount":200},"oldPrice":{"amount":200},"basePrice":{"amount":200},"finalPrice":{"amount":200}}                    }
+                }
+            }
+        }
+    </script>
+	            </div>
+	        </div>
+	    </div>
+	    	</div>
+	</div>

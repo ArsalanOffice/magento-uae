@@ -1,0 +1,6 @@
+<ul class="social-link flex-layout justify-content-lg-end justify-content-center">
+<li class="me-5 pe-2"><a class="my-tooltip-top tooltip-center" href="https://facebook.com/"> <span class="fab fa-facebook-f tooltip-toggle"><span class="tooltip-content no-wrap">Follow on Facebook</span></span> </a></li>
+<li class="me-5 pe-2"><a class="my-tooltip-top tooltip-center" href="https://twitter.com/"> <span class="fab fa-twitter"><span class="tooltip-content no-wrap">Follow on Twitter</span></span></a></li>
+<li class="me-5 pe-2"><a class="my-tooltip-top tooltip-center" href="https://instagram.com/"> <span class="fab fa-instagram"><span class="tooltip-content no-wrap">Follow on Instagram</span></span> </a></li>
+<li class="me-5 pe-2"><a class="my-tooltip-top tooltip-center" href="https://dribbble.com/"> <span class="fab fa-pinterest"><span class="tooltip-content no-wrap">Follow on rss</span></span> </a></li>
+</ul>

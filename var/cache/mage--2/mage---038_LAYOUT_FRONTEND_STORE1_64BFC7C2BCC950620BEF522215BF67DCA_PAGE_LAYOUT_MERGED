@@ -1,0 +1,2 @@
+a:4:{s:4:"hash";s:0:"";s:5:"mtime";i:1756196722;s:6:"expire";i:1787732722;s:4:"tags";s:67:"038_AJAXSUITE_ADDCART_SUCCESS,038_LAYOUT_GENERAL_CACHE_TAG,038_MAGE";}
+{"pageLayout":"","layout":"<container name=\"root\">\n   <block class=\"Blueskytechco\\AjaxSuite\\Block\\AjaxCart\\Success\" name=\"wrapper.success\" template=\"Blueskytechco_AjaxSuite::addcart_success.phtml\">\n      <block class=\"Magento\\Catalog\\Block\\Product\\Gallery\" as=\"product_image\" template=\"Blueskytechco_AjaxSuite::product\/image.phtml\"\/>\n   <\/block>\n<\/container>\n"}

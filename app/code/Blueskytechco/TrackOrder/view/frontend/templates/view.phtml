@@ -1,0 +1,56 @@
+<?php
+/** @var \Magento\Sales\Model\Order $order */
+$order = $block->getData('order');
+$items = $order->getAllVisibleItems();
+?>
+
+<h2 class="text-2xl font-semibold mb-4">Order #: <?= $order->getIncrementId() ?></h2>
+<p class="text-sm text-gray-600">Status: <span class="capitalize"><?= $order->getStatus() ?></span></p>
+<p class="text-sm text-gray-600 mb-6">Created At: <?= $order->getCreatedAt() ?></p>
+
+<h3 class="text-xl font-semibold mb-3">Items Ordered</h3>
+<div class="overflow-x-auto">
+    <table class="w-full border border-gray-200 text-left text-sm">
+        <thead class="bg-gray-100 border-b border-gray-200">
+            <tr>
+                <th class="px-4 py-2 font-medium text-gray-700">Product Name</th>
+                <th class="px-4 py-2 font-medium text-gray-700">SKU</th>
+                <th class="px-4 py-2 font-medium text-gray-700 text-center">Price</th>
+                <th class="px-4 py-2 font-medium text-gray-700 text-center">Qty</th>
+                <th class="px-4 py-2 font-medium text-gray-700 text-center">Subtotal</th>
+            </tr>
+        </thead>
+        <tbody>
+            <?php foreach ($items as $item): ?>
+                <tr class="border-b border-gray-100">
+                    <td class="px-4 py-2"><?= $item->getName() ?></td>
+                    <td class="px-4 py-2"><?= $item->getSku() ?></td>
+                    <td class="px-4 py-2 text-center"><?= number_format($item->getPrice(), 2) ?></td>
+                    <td class="px-4 py-2 text-center"><?= (int)$item->getQtyOrdered() ?></td>
+                    <td class="px-4 py-2 text-center"><?= number_format($item->getRowTotal(), 2) ?></td>
+                </tr>
+            <?php endforeach; ?>
+        </tbody>
+    </table>
+</div>
+<br>
+<div class="mt-8 flex justify-end">
+    <table class="text-right text-base">
+        <tr>
+            <td class="px-4 py-1 text-gray-700">Subtotal</td>
+            <td class="px-4 py-1"><?= number_format($order->getSubtotal(), 2) ?></td>
+        </tr>
+        <tr>
+            <td class="px-4 py-1 text-gray-700">Shipping & Handling</td>
+            <td class="px-4 py-1"><?= number_format($order->getShippingAmount(), 2) ?></td>
+        </tr>
+        <tr>
+            <td class="px-4 py-1 text-gray-700">Gift Card</td>
+            <td class="px-4 py-1"><?= number_format($order->getGiftCardsAmount() ?? 0.00, 2) ?></td>
+        </tr>
+        <tr class="font-semibold">
+            <td class="px-4 py-2">Grand Total</td>
+            <td class="px-4 py-2"><?= number_format($order->getGrandTotal(), 2) ?></td>
+        </tr>
+    </table><br><br>
+</div>

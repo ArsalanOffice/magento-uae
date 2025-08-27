@@ -1,0 +1,17 @@
+RewriteEngine on
+
+# Allow direct access to specific folders
+RewriteCond %{REQUEST_URI} !^/pub/
+RewriteCond %{REQUEST_URI} !^/setup/
+RewriteCond %{REQUEST_URI} !^/update/
+RewriteCond %{REQUEST_URI} !^/dev/
+
+# Redirect all other traffic to /pub
+RewriteRule .* /pub/$0 [L]
+
+# Set the default index file
+DirectoryIndex index.php
+
+# Ensure .js files are served correctly
+AddType application/javascript .js
+AddCharset utf-8 .js

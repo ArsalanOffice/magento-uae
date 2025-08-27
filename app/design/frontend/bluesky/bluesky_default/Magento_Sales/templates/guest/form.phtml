@@ -1,0 +1,15 @@
+<form action="<?= $block->getUrl('sales/guest/view') ?>" method="post">
+    <?= $block->getBlockHtml('formkey') ?>
+    <div class="field">
+        <label for="oar-order-id">Order ID</label>
+        <input type="text" name="oar_order_id" id="oar-order-id" required />
+    </div>
+
+    <div class="field">
+        <label for="oar-email">Email Address</label>
+        <input type="email" name="oar_email" id="oar-email" required />
+    </div>
+
+    <br>
+    <button type="submit">Track Order</button><br>
+</form>

@@ -1,0 +1,32 @@
+a:4:{s:4:"hash";s:0:"";s:5:"mtime";i:1756277233;s:6:"expire";i:1756280833;s:4:"tags";s:48:"038_BLOCK_HTML,038_CAT_P_1318,038_CAT_P,038_MAGE";}
+                <div class="swatch-opt-1318"
+         data-role="swatch-option-1318"></div>
+
+    <script type="text/x-magento-init">
+        {
+            "[data-role=swatch-option-1318]": {
+                "Magento_Swatches/js/swatch-renderer": {
+                    "selectorProduct": ".product-item-details",
+                    "onlySwatches": true,
+                    "enableControlLabel": false,
+                    "numberToShow": 16,
+                    "jsonConfig": {"attributes":{"159":{"id":"159","code":"size","label":"Size","options":[{"id":"33","label":"36 Size","products":["1316"]},{"id":"34","label":"38 Size","products":["1317"]}],"position":"0"}},"template":"AED\u00a0<%- data.price %>","currencyFormat":"AED\u00a0%s","optionPrices":{"1316":{"baseOldPrice":{"amount":1000},"oldPrice":{"amount":1000},"basePrice":{"amount":1000},"finalPrice":{"amount":1000},"tierPrices":[],"msrpPrice":{"amount":0}},"1317":{"baseOldPrice":{"amount":1000},"oldPrice":{"amount":1000},"basePrice":{"amount":1000},"finalPrice":{"amount":1000},"tierPrices":[],"msrpPrice":{"amount":0}}},"priceFormat":{"pattern":"AED\u00a0%s","precision":2,"requiredPrecision":2,"decimalSymbol":".","groupSymbol":",","groupLength":3,"integerRequired":false},"prices":{"baseOldPrice":{"amount":1000},"oldPrice":{"amount":1000},"basePrice":{"amount":1000},"finalPrice":{"amount":1000}},"productId":"1318","chooseText":"Choose an Option...","images":[],"index":{"1316":{"159":"33"},"1317":{"159":"34"}},"salable":[],"canDisplayShowOutOfStockStatus":false,"channel":"website","salesChannelCode":"base","sku":{"1316":"01152127-036-RED","1317":"01152127-040-RED"}},
+                    "jsonSwatchConfig": [],
+                    "mediaCallback": "http\u003A\u002F\u002Fmagento\u002Duae.uigmts.com\u002Fswatches\u002Fajax\u002Fmedia\u002F",
+                    "jsonSwatchImageSizeConfig": {"swatchImage":{"width":40,"height":40},"swatchThumb":{"height":90,"width":110}},
+                    "showTooltip": 1                }
+            }
+        }
+    </script>
+
+    <script type="text/x-magento-init">
+        {
+            "[data-role=priceBox][data-price-box=product-id-1318]": {
+                "priceBox": {
+                    "priceConfig": {
+                        "priceFormat": {"pattern":"AED\u00a0%s","precision":2,"requiredPrecision":2,"decimalSymbol":".","groupSymbol":",","groupLength":3,"integerRequired":false},
+                        "prices": {"baseOldPrice":{"amount":1000},"oldPrice":{"amount":1000},"basePrice":{"amount":1000},"finalPrice":{"amount":1000}}                    }
+                }
+            }
+        }
+    </script>
